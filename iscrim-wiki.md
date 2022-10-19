@@ -24,8 +24,8 @@
   <img width="1728" alt="스크린샷 2022-10-19 22 05 11" src="https://user-images.githubusercontent.com/69297889/196699085-c6a95415-f57a-4fa3-9191-8bc1560f61b9.png">
 </details>
 <details>
-  <summary>대진표 페이지</summary>
-  <img width="1728" alt="스크린샷 2022-10-19 22 10 12" src="https://user-images.githubusercontent.com/69297889/196700281-a5468d05-20f9-4664-8d69-e64b532d13f3.png">
+  <summary>스폰서쉽 페이지</summary>
+  <img width="1728" alt="스크린샷 2022-10-19 22 18 00" src="https://user-images.githubusercontent.com/69297889/196702105-d629be0b-ee92-4496-82c2-fd6988fa8bbc.png">
 </details>
 <details>
   <summary>대진표 페이지</summary>
