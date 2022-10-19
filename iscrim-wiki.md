@@ -11,3 +11,7 @@
   <summary>대회 대진표 생성하기</summary>
   <img src="https://user-images.githubusercontent.com/69297889/196697090-7b0b943b-7b59-4d90-a87a-0288dc686546.gif" />
 </details>
+<details>
+  <summary>다크모드</summary>
+  <img src="https://user-images.githubusercontent.com/69297889/196698477-bf74ea1f-04fe-4d9a-8c60-81e750f55069.gif" />
+</details>
