@@ -7,3 +7,7 @@
   <summary>대회 생성하기</summary>
   <img src="https://user-images.githubusercontent.com/69297889/196696050-fb874a55-0b26-4437-a1df-c6913f899858.gif" />
 </details>
+<details>
+  <summary>대회 대진표 생성하기</summary>
+  <img src="https://user-images.githubusercontent.com/69297889/196697090-7b0b943b-7b59-4d90-a87a-0288dc686546.gif" />
+</details>
