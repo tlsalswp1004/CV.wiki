@@ -23,4 +23,28 @@
   <summary>대회 정보 페이지</summary>
   <img width="1728" alt="스크린샷 2022-10-19 22 05 11" src="https://user-images.githubusercontent.com/69297889/196699085-c6a95415-f57a-4fa3-9191-8bc1560f61b9.png">
 </details>
+<details>
+  <summary>대진표 페이지</summary>
+  <img width="1728" alt="스크린샷 2022-10-19 22 10 12" src="https://user-images.githubusercontent.com/69297889/196700281-a5468d05-20f9-4664-8d69-e64b532d13f3.png">
+</details>
+<details>
+  <summary>대진표 페이지</summary>
+  <img width="1728" alt="스크린샷 2022-10-19 22 11 59" src="https://user-images.githubusercontent.com/69297889/196700600-0d4a271f-9248-4b31-b7ce-cc8e2000d278.png">
+</details>
+<details>
+  <summary>분석 페이지</summary>
+  <img width="1728" alt="스크린샷 2022-10-19 22 11 59" src="https://user-images.githubusercontent.com/69297889/196700600-0d4a271f-9248-4b31-b7ce-cc8e2000d278.png">
+</details>
+<details>
+  <summary>대회 설정 페이지</summary>
+  <img width="1728" alt="스크린샷 2022-10-19 22 12 55" src="https://user-images.githubusercontent.com/69297889/196700889-6af40745-283a-4b05-83c7-2ba0182368ae.png">
+</details>
+<details>
+  <summary>접수팀 페이지</summary>
+  <img width="1728" alt="스크린샷 2022-10-19 22 14 29" src="https://user-images.githubusercontent.com/69297889/196701244-7f2b8565-8f33-4211-8fb0-c29676c36ef8.png">
+</details>
+<details>
+  <summary>대회 관리 페이지</summary>
+  <img width="1728" alt="스크린샷 2022-10-19 22 16 07" src="https://user-images.githubusercontent.com/69297889/196701649-c22fc9ae-304a-4b67-ade1-2cf0e0bc1814.png">
+</details>
 
